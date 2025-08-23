@@ -1,0 +1,40 @@
+{
+  "name": "aditya-rao-portfolio",
+  "version": "1.0.0",
+  "description": "Interactive 3D portfolio website for Aditya Rao - Software Engineer",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx serve . --live",
+    "build": "echo 'No build process needed for static site'",
+    "deploy-netlify": "npx netlify-cli deploy --prod --dir .",
+    "deploy-vercel": "npx vercel --prod",
+    "deploy-surge": "npx surge ."
+  },
+  "keywords": [
+    "portfolio",
+    "threejs",
+    "3d",
+    "software-engineer",
+    "interactive",
+    "responsive",
+    "modern"
+  ],
+  "author": {
+    "name": "Aditya Rao",
+    "email": "adityarao1501@gmail.com",
+    "url": "https://github.com/yourusername"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/aditya-rao-portfolio.git"
+  },
+  "homepage": "https://yourusername.github.io/aditya-rao-portfolio",
+  "devDependencies": {
+    "serve": "^14.0.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
