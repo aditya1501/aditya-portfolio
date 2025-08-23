@@ -23,14 +23,14 @@
   "author": {
     "name": "Aditya Rao",
     "email": "adityarao1501@gmail.com",
-    "url": "https://github.com/yourusername"
+    "url": "https://github.com/aditya1501"
   },
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/yourusername/aditya-rao-portfolio.git"
+    "url": "https://github.com/aditya1501/aditya-portfolio.git"
   },
-  "homepage": "https://yourusername.github.io/aditya-rao-portfolio",
+  "homepage": "https://aditya1501.github.io/aditya-portfolio",
   "devDependencies": {
     "serve": "^14.0.0"
   },
