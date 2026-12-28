@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Aditya Rao | Backend Software Engineer (Java, Spring Boot, Kafka, AWS)</title>
-  <meta name="description" content="Backend software engineer in Bengaluru with 5 years of experience in Java, Spring Boot, Kafka and AWS. Notifications at 100M+ messages a month, identity verification, pricing and rewards.">
+  <meta name="description" content="Backend software engineer in Bengaluru with 4.5 years of experience in Java, Spring Boot, Kafka and AWS. Notifications at 100M+ messages a month, pricing and rewards.">
   <link rel="canonical" href="https://aditya1501.github.io/aditya-portfolio/">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://aditya1501.github.io/aditya-portfolio/">
@@ -46,7 +46,7 @@
         <h1>Aditya Rao</h1>
         <p class="role">Backend Software Engineer, Bengaluru</p>
         <p class="lead">I build backend systems that keep working when the things they depend on don't: slow providers, failed vendor calls, retries and replays.</p>
-        <p class="lead">5 years across fintech and automotive retail, mostly in Java, Spring Boot, Kafka and AWS.</p>
+        <p class="lead">4.5 years across fintech and automotive retail, mostly in Java, Spring Boot, Kafka and AWS.</p>
         <div class="actions">
           <a class="btn primary" href="mailto:adityarao1501@gmail.com">Email me</a>
           <a class="btn" href="https://www.linkedin.com/in/adityaraoo/">LinkedIn</a>
@@ -54,7 +54,7 @@
         </div>
         <dl class="stats">
           <div><dt>messages a month through the notification service</dt><dd>100M+</dd></div>
-          <div><dt>identity verification requests a day, at 99.95% availability</dt><dd>4M+</dd></div>
+          <div><dt>dealers moved to a new in-house pricing engine</dt><dd>1,000+</dd></div>
           <div><dt>search latency, down from 800ms</dt><dd>90ms</dd></div>
         </dl>
       </div>
@@ -70,7 +70,6 @@
             <ul>
               <li>Built a notification service handling 100M+ messages a month across push, SMS, email and WhatsApp. Kinesis fanout, retries and backpressure isolate slow providers.</li>
               <li>Moved delivery-report ingestion to Java Virtual Threads: 35% higher concurrency and 40% lower P99 latency.</li>
-              <li>Built identity verification flows for 4M+ requests a day at 99.95% availability, with circuit breakers and graceful degradation.</li>
               <li>Built the Rewards Service from scratch, using idempotency keys to prevent duplicate payouts.</li>
               <li>Integrated Digital Gold pricing and settlement APIs for fractional buys.</li>
             </ul>
@@ -96,15 +95,6 @@
             </ul>
             <p class="tech">Java, gRPC, Spring Sleuth, OpenTelemetry</p>
           </li>
-          <li>
-            <h3>Software Engineer, Yojak</h3>
-            <p class="when">Dec 2021 to May 2022</p>
-            <ul>
-              <li>Built order-review and bot-escalation workflows that don't create duplicate tickets when webhooks replay.</li>
-              <li>Reduced review-list API latency by about 30% through PostgreSQL indexing and query optimisation.</li>
-            </ul>
-            <p class="tech">PostgreSQL, Freshdesk, async workers</p>
-          </li>
         </ol>
         <p class="edu"><strong>B.Tech, Computer Science</strong>, JSS Academy of Technical Education, Noida (2017 to 2021), 8.3/10</p>
       </div>
@@ -115,7 +105,7 @@
         <h2>Projects</h2>
         <article class="feature">
           <h3><a href="https://github.com/aditya1501/llm-engineering-lab">llm-engineering-lab</a></h3>
-          <p>Reproducible engineering challenges for production LLM applications. The first one, now ready, compares four ways to detect hallucinated claims on a 100-example labelled dataset. It runs fully offline with mocked model responses, and CI fails if the committed results drift from the code.</p>
+          <p>Reproducible engineering challenges for production LLM applications. Two are ready: one compares four ways to detect hallucinated claims on a 100-example labelled dataset, the other tests a multi-agent support system against injected failures. Both run fully offline with mocked model responses, and CI fails if the committed results drift from the code.</p>
           <p class="tech">Python, FastAPI, Docker, GitHub Actions</p>
         </article>
         <article class="feature">
